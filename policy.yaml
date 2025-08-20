@@ -1,0 +1,14 @@
+dataset:
+  name: demo_dataset
+  version: v1
+
+privacy:
+  min_cell_n: 5
+  dp:
+    enabled: true
+    per_query_epsilon: 1.0
+    epsilon_budget_per_key: 5.0
+
+security:
+  api_keys:
+    - testkey123

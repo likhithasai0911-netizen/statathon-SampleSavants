@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+duckdb
+pyyaml
+pandas
+requests
+python-dotenv
+openai
+tiktoken
+psycopg2-binary
+sqlalchemy
+alembic
+pydantic
+matplotlib
+seaborn
